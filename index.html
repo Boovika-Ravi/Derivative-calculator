@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Advanced Derivative Calculator with Graph</title>
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Math.js -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/mathjs/11.8.0/math.min.js"></script>
+
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<div class="container">
+    <h1>Advanced Derivative Calculator</h1>
+    <p>Supports Polynomial, Trigonometric, Logarithmic & Exponential Functions</p>
+
+    <input type="text" id="functionInput" 
+        placeholder="Enter function e.g. x^3 + sin(x) + log(x)">
+
+    <div class="buttons">
+        <button onclick="calculateDerivatives()">Calculate</button>
+        <button onclick="clearFields()">Clear</button>
+    </div>
+
+    <div class="results">
+        <h3>Results:</h3>
+        <p><strong>First Derivative:</strong> <span id="first"></span></p>
+        <p><strong>Second Derivative:</strong> <span id="second"></span></p>
+        <p><strong>Third Derivative:</strong> <span id="third"></span></p>
+    </div>
+
+    <canvas id="graph" width="800" height="400"></canvas>
+
+    <div id="error" class="error"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

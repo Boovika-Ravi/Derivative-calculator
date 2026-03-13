@@ -1,0 +1,105 @@
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.container {
+    width: 95%;
+    max-width: 950px;
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+    text-align: center;
+}
+
+h1 {
+    color: #4b0082;
+    margin-bottom: 10px;
+}
+
+p {
+    color: #555;
+}
+
+input {
+    width: 85%;
+    padding: 12px;
+    margin: 15px 0;
+    font-size: 16px;
+    border-radius: 8px;
+    border: 2px solid #764ba2;
+    outline: none;
+    transition: 0.3s;
+}
+
+input:focus {
+    border-color: #667eea;
+    box-shadow: 0 0 8px rgba(102, 126, 234, 0.5);
+}
+
+.buttons {
+    margin: 10px 0;
+}
+
+button {
+    padding: 12px 25px;
+    margin: 8px;
+    font-size: 16px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+    font-weight: bold;
+}
+
+/* Calculate Button */
+button:nth-child(1) {
+    background: linear-gradient(45deg, #36d1dc, #5b86e5);
+    color: white;
+}
+
+button:nth-child(1):hover {
+    transform: scale(1.05);
+}
+
+/* Clear Button */
+button:nth-child(2) {
+    background: linear-gradient(45deg, #ff512f, #dd2476);
+    color: white;
+}
+
+button:nth-child(2):hover {
+    transform: scale(1.05);
+}
+
+.results {
+    margin-top: 20px;
+    background: #f0f3ff;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+.results span {
+    color: #1a237e;
+    font-weight: bold;
+}
+
+canvas {
+    margin-top: 25px;
+    background: #ffffff;
+    border-radius: 10px;
+    padding: 10px;
+}
+
+.error {
+    color: #d50000;
+    margin-top: 15px;
+    font-weight: bold;
+}
